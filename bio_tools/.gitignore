@@ -1,0 +1,10 @@
+# Python cache files
+__pycache__/
+
+# output results
+/output_files/filtered/
+/output_files
+
+# logs
+/logs/
+
